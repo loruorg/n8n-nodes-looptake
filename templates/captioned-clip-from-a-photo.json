@@ -1,0 +1,120 @@
+{
+  "name": "Make a captioned clip from a photo with Looptake",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## A captioned clip from a photo\n1. In the two Looptake nodes, choose your credential. In **Make the clip**, choose a model that makes sound.\n2. Open the form of **Photo and idea** and send a picture.\n3. After **Add captions**, put a node that takes a file: Google Drive, Slack or Telegram.\n\nWhen nobody speaks in the clip, delete **Add captions**.",
+        "width": 460,
+        "height": 240
+      },
+      "id": "4b7d52c7-8375-51a8-8b98-32963b74d811",
+      "name": "Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -300
+      ]
+    },
+    {
+      "parameters": {
+        "formTitle": "Make a clip from a photo",
+        "formDescription": "The clip starts on your photo.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Photo",
+              "fieldType": "file",
+              "multipleFiles": false,
+              "acceptFileTypes": ".png, .jpg, .jpeg, .webp",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "What happens",
+              "fieldType": "textarea",
+              "placeholder": "The mug steams, the camera moves in slowly",
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "2b7d3830-f013-5b0e-855b-dfc65c19d1cb",
+      "name": "Photo and idea",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "ee09c332-0882-5e97-b34b-d205d689e76c"
+    },
+    {
+      "parameters": {
+        "resource": "video",
+        "operation": "generate",
+        "model": "",
+        "prompt": "={{ $json[\"What happens\"] }}",
+        "firstFrame": "Photo",
+        "seconds": 5,
+        "aspectRatio": "9:16",
+        "audio": true,
+        "options": {}
+      },
+      "id": "13701ea7-d7a7-5ee7-ab31-31819e0612c9",
+      "name": "Make the clip",
+      "type": "n8n-nodes-looptake.looptake",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "video",
+        "operation": "caption",
+        "source": "data",
+        "seconds": 5,
+        "captionStyle": "highlight",
+        "options": {}
+      },
+      "id": "791f3564-97dc-5675-b894-25e21683a02c",
+      "name": "Add captions",
+      "type": "n8n-nodes-looptake.looptake",
+      "typeVersion": 1,
+      "position": [
+        520,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Photo and idea": {
+      "main": [
+        [
+          {
+            "node": "Make the clip",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Make the clip": {
+      "main": [
+        [
+          {
+            "node": "Add captions",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

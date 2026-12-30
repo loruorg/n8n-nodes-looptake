@@ -1,0 +1,11 @@
+{
+	"node": "n8n-nodes-looptake.looptake",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://looptake.com/integrations/n8n" }],
+		"primaryDocumentation": [{ "url": "https://looptake.com/integrations/n8n" }]
+	},
+	"alias": ["video", "image", "speech", "music", "text to video", "image to video", "Higgsfield"]
+}

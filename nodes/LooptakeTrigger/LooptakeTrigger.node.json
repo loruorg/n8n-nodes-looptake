@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-looptake.looptakeTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://looptake.com/integrations/n8n" }],
+		"primaryDocumentation": [{ "url": "https://looptake.com/integrations/n8n" }]
+	}
+}
