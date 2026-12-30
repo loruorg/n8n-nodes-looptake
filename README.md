@@ -7,7 +7,7 @@
 
 The nodes have no dependencies. They send requests to your Looptake only, and to the storage address that it gives for uploads and downloads.
 
-![An n8n workflow that writes a prompt, makes a video with Looptake and adds captions](https://raw.githubusercontent.com/loruorg/n8n-nodes-looptake/main/assets/workflow.png)
+![A finished n8n run: a form takes a photo and an idea, Looptake makes the clip and adds the captions](https://raw.githubusercontent.com/loruorg/n8n-nodes-looptake/main/assets/workflow.png)
 
 ## Install
 
@@ -57,14 +57,14 @@ Choose the events and activate the workflow. The node makes its own webhook in L
 
 The node checks the signature of each delivery and starts a workflow once for each event.
 
-## Example: a captioned ad from each new product photo
+## Example: a captioned clip from a photo
 
 [`templates/captioned-clip-from-a-photo.json`](templates/captioned-clip-from-a-photo.json) has a form for a photo and a line of text. Import it with **Import from File**.
 
 1. **On form submission**: a photo and what should happen in the clip
 2. **Looptake**, Video: Generate, with the photo as **First Frame**
-3. **Looptake**, Video: Add Captions, for clips with speech
-4. Any node that takes a file: Google Drive, Slack, Telegram or an upload to a social network
+3. **Looptake**, Video: Add Captions, when someone speaks in the clip
+4. Any node that takes a file: Google Drive, Slack or Telegram
 
 ## Limits
 

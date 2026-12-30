@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-looptake",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n nodes for Looptake, the open-source AI video studio: make videos, images, speech and music, run one-click apps and whole productions, and start a workflow when a render is ready",
   "license": "MIT",
   "homepage": "https://looptake.com/integrations/n8n",
