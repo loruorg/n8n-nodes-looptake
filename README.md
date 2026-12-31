@@ -17,7 +17,7 @@ Tested with n8n 1.123, 2.50 and 3.7.
 
 ## Set up
 
-1. Get a Looptake. [Run it on your own server](https://looptake.com/developers/docs/self-host) with Docker, free and with no limits, or use a paid plan of [Looptake Cloud](https://looptake.com/pricing), the hosted version.
+1. Get a Looptake. [Run it on your own server](https://looptake.com/developers/docs/self-host) with Docker, free and with no limits, or use [Looptake Cloud](https://looptake.com/pricing), the hosted version. Its Free plan has API keys too.
 2. In Looptake, open **Settings > Developers** and create an API key with `generations:read`, `generations:write` and `assets:write`. The trigger also needs `webhooks:write`.
 3. In n8n, make a **Looptake API** credential with the key. For your own server, set the API URL to its address and `/api/v1`, such as `https://studio.example.com/api/v1`.
 
