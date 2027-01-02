@@ -62,8 +62,7 @@ function refusal(error: unknown): { type: string; message: string } | undefined 
 		context?: { data?: unknown };
 	};
 	const data = (response?.data ?? context?.data) as
-		| { error?: { type?: unknown; message?: unknown } }
-		| undefined;
+		{ error?: { type?: unknown; message?: unknown } } | undefined;
 	const { type, message } = data?.error ?? {};
 	if (typeof message !== 'string' || !message) return undefined;
 	return { type: typeof type === 'string' ? type : 'unknown', message };
