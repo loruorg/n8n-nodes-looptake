@@ -19,7 +19,7 @@ jobs:
             .user.login == "dependabot[bot]" or
             ((.body // "") | split("\n") | any(
               rtrimstr("\r") | ascii_downcase ==
-              "- [x] i agree to the [looptake contributor license agreement](https://github.com/loruorg/n8n-nodes-looptake/blob/main/contributor_license_agreement.md)."
+              "- [x] i agree to the [looptake contributor license agreement](https://github.com/looptake/n8n-nodes-looptake/blob/main/contributor_license_agreement.md)."
             ))
           ' "$GITHUB_EVENT_PATH" >/dev/null; then
             echo "::error::Read the agreement in CONTRIBUTOR_LICENSE_AGREEMENT.md. If you agree, tick the box in the pull request description. Restore the line from .github/pull_request_template.md if it is missing."

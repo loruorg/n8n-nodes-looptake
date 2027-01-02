@@ -7,7 +7,7 @@
 
 The nodes have no dependencies. They send requests to your Looptake only, and to the storage address that it gives for uploads and downloads.
 
-![A finished n8n run: a form takes a photo and an idea, Looptake makes the clip and adds the captions](https://raw.githubusercontent.com/loruorg/n8n-nodes-looptake/main/assets/workflow.png)
+![A finished n8n run: a form takes a photo and an idea, Looptake makes the clip and adds the captions](https://raw.githubusercontent.com/looptake/n8n-nodes-looptake/main/assets/workflow.png)
 
 ## Install
 
@@ -74,23 +74,23 @@ The node checks the signature of each delivery and starts a workflow once for ea
 
 ## Help
 
-Open an [issue](https://github.com/loruorg/n8n-nodes-looptake/issues) or write to support@looptake.com. The [API docs](https://looptake.com/developers) describe each field.
+Open an [issue](https://github.com/looptake/n8n-nodes-looptake/issues) or write to support@looptake.com. The [API docs](https://looptake.com/developers) describe each field.
 
 ## Star History
 
-<a href="https://gitdebt.com/loruorg/n8n-nodes-looptake?ref=readme">
+<a href="https://gitdebt.com/looptake/n8n-nodes-looptake?ref=readme">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.gitdebt.com/api/repos/loruorg/n8n-nodes-looptake/chart.svg?theme=dark&animate=1" />
-    <img alt="Cumulative GitHub stars for loruorg/n8n-nodes-looptake over time" src="https://api.gitdebt.com/api/repos/loruorg/n8n-nodes-looptake/chart.svg?theme=light&animate=1" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.gitdebt.com/api/repos/looptake/n8n-nodes-looptake/chart.svg?theme=dark&animate=1" />
+    <img alt="Cumulative GitHub stars for looptake/n8n-nodes-looptake over time" src="https://api.gitdebt.com/api/repos/looptake/n8n-nodes-looptake/chart.svg?theme=light&animate=1" />
   </picture>
 </a>
 
 ## Contributors
 
-<a href="https://gitdebt.com/loruorg/n8n-nodes-looptake?ref=readme">
+<a href="https://gitdebt.com/looptake/n8n-nodes-looptake?ref=readme">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.gitdebt.com/api/repos/loruorg/n8n-nodes-looptake/stats/contributors.svg?theme=dark&animate=1" />
-    <img alt="Everyone who has landed commits in loruorg/n8n-nodes-looptake, ranked by commit count" src="https://api.gitdebt.com/api/repos/loruorg/n8n-nodes-looptake/stats/contributors.svg?theme=light&animate=1" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.gitdebt.com/api/repos/looptake/n8n-nodes-looptake/stats/contributors.svg?theme=dark&animate=1" />
+    <img alt="Everyone who has landed commits in looptake/n8n-nodes-looptake, ranked by commit count" src="https://api.gitdebt.com/api/repos/looptake/n8n-nodes-looptake/stats/contributors.svg?theme=light&animate=1" />
   </picture>
 </a>
 

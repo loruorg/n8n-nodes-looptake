@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-looptake",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "n8n nodes for Looptake, the open-source AI video studio: make videos, images, speech and music, run one-click apps and whole productions, and start a workflow when a render is ready",
   "license": "MIT",
   "homepage": "https://looptake.com/integrations/n8n",
@@ -22,9 +22,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/loruorg/n8n-nodes-looptake.git"
+    "url": "git+https://github.com/looptake/n8n-nodes-looptake.git"
   },
-  "bugs": "https://github.com/loruorg/n8n-nodes-looptake/issues",
+  "bugs": "https://github.com/looptake/n8n-nodes-looptake/issues",
   "scripts": {
     "build": "n8n-node build",
     "dev": "n8n-node dev",
